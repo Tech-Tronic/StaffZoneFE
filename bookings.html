@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Bookings</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>StaffZone</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="rooms.html">Rooms</a>
+<a href="guests.html">Guests</a>
+<a href="bookings.html">Bookings</a>
+<a href="floors.html">Floors</a>
+
+</div>
+
+<div class="topbar">
+
+<h3>Bookings Management</h3>
+
+</div>
+
+<div class="main">
+
+<div class="form-card">
+
+<div class="form-title">Add Booking</div>
+
+<div class="form-grid">
+
+<div class="input-field">
+<label>Room ID</label>
+<input id="roomId" type="number" placeholder="Enter Room ID">
+</div>
+
+<div class="input-field">
+<label>Guest ID</label>
+<input id="guestId" type="number" placeholder="Enter Guest ID">
+</div>
+
+<div class="input-field">
+<label>Check In</label>
+<input id="checkIn" type="date">
+</div>
+
+<div class="input-field">
+<label>Check Out</label>
+<input id="checkOut" type="date">
+</div>
+
+</div>
+
+<button class="add-btn" onclick="createBooking()">
+
+Add Booking
+
+</button>
+
+</div>
+
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+<th>ID</th>
+<th>Room</th>
+<th>Guest</th>
+<th>Check In</th>
+<th>Check Out</th>
+</tr>
+
+</thead>
+
+<tbody id="bookingsTable"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/bookings.js"></script>
+
+</body>
+
+</html>
